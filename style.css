@@ -1,0 +1,323 @@
+ *{font-family: "Inter", sans-serif;}
+
+
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    /* height: 100vh; Removed as it's now only for the header */
+    /* position: relative; Removed as it's not needed for the header */
+
+}
+#home{
+    /* width: 100%; */
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 100px;
+}
+#logo{
+    width: 130px;
+
+}
+.links{
+    display: flex;
+    list-style: none;
+    align-items: center;
+
+}
+.link{
+    margin-left: 80px;
+    text-decoration:none ;
+    font-size: 20px;
+    font-weight: 800;
+    color: black;
+
+
+}
+.link:hover{
+    color: orange;
+}
+.body{
+    margin-top: 10%;
+    margin-left: 10%;
+    position: relative; /* Added for absolute positioning of .imgmain */
+ }
+ .heading-text{ /* Changed from .Heading */
+    margin-top: 50px; /* Adjusted from -500px for better flow */
+
+
+ }
+ .body h1{
+    font-size: 80px; /* Consider responsive font sizes */
+ }
+ .body p{
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+ }
+ .body a {
+    padding: 20px 30px;
+    background-color: black;
+    color: orange;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+ }
+
+
+.imgmain{
+    width: 40%;
+    height: 100%; /* Made image a little bigger */
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+
+}
+.imggroup{
+    position: absolute;
+    height: 100%;
+    transform: translateX(-50%);
+    transition: bottom 1.5s ease-in-out, left 1.5s ease-in-out; /* Smoother transition */
+    left: 50%;
+    bottom: 0px;
+
+}.imgmain img{
+    width: 50%;
+
+}
+
+.imgmain:hover #imgshape{
+    bottom: 70px;
+
+
+
+} 
+.imgmain:hover #imggrl{
+    left: 40%;
+    
+
+
+} 
+/* .head3{
+    margin-top: 250px;
+    text-align: center;
+    margin-right: 100px;
+    color: black;
+    font-size: 20px;
+} */
+
+/* .head4{ */
+    /* margin-top: px;
+    padding:0px;
+    margin-right: 50px; */
+/* }
+.head3 p{
+   width: 600px;
+   text-align: start;
+
+    margin-left: 500px;
+    margin-bottom: -80px;
+} 
+.head5{
+    margin-left: 500px;
+    margin-top: -150px
+}
+.icons li{
+    display: flex;
+    list-style: none;
+    align-items: center;
+
+}
+.icons li i{
+    margin-right: 30px;
+} */
+
+
+
+ /* about */
+
+ #about{
+    margin: 20% 8% 0 8%;
+ }
+ .heading{
+    text-align: center;
+ }
+ .heading h1{
+    font-size: 30px;
+
+ }
+ .heading span{
+    font-size: 30px;
+    font-weight: 800;
+    color: orange;
+
+ }
+ .about-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+ }
+ .about-image img{
+    width:80%;
+
+ }
+.about-details{
+    margin-top: 30px;
+
+}
+.about-details p{
+    font-size: 20px;
+    font-weight: 700;
+}
+.information{
+    margin: 30px 10px;
+}
+.info-box{
+    margin-bottom: 20px;
+}
+.info-box span{
+    margin-left: 20px;
+    font-weight: 700;
+}
+
+.skills{
+    text-align: center;
+}
+.skills h1{ /* Fixed typo: skils -> skills */
+    font-size: 40px;
+    font-weight: 800;
+
+}
+.skills span{
+    font-size: 20px;
+    color: orange;
+    font-weight: 700;
+}
+.skill-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 20px;
+    
+}
+/* .imgskills img { Removed as .imgskills is not in HTML anymore } */
+.skills-image img{ /* Target the image directly within .skills-image */
+    width: 80%;
+    /* margin-left: 600px; Removed to allow grid to handle positioning */
+}
+.progress-bar{
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 20px;
+}
+.progress-bar h3 { /* Changed from h1 to h3 to match HTML */
+    margin-bottom: 5px; /* Add some space below the heading */
+}
+.bar{
+    width: 100%;
+    height: 0.5rem;
+    background-color: black;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+}
+.htmlbar{
+    background-color: orange;
+    width: 85%;
+}
+.cssbar{
+    background-color: orange;
+    width: 95%;
+}
+.jsbar{
+    background-color: orange;
+    width: 80%;
+}
+.reactbar{
+    background-color: orange;
+    width: 65%;
+
+}
+.skills-image {
+    /* margin-left: 700px; Removed to allow grid to handle positioning */
+    /* margin-top: -400px; Removed to allow grid to handle positioning */
+}
+#entireskills{
+    margin-top: 100px;
+}
+ #contact{
+    margin: 3% 8% 0% 8%;
+    padding-bottom: 20px;}  
+.icons{
+  margin-top: 40px;
+  display:flex;
+  justify-content:center;
+  font-size: 40px;
+
+}
+
+
+
+.icon-item{ /* Changed from #icon to .icon-item */
+    width: 60px;
+    height: 60px;
+    margin: 0px 20px;
+    /* border: 1px solid red; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: orange; */
+
+}
+.icons i{
+    color: black;
+
+}.icon-item:hover{ /* Changed from #icon:hover to .icon-item:hover */
+    background-image: linear-gradient(to top right,rgb(116, 87, 34),rgb(228, 149, 4));
+    animation: shake 2s;
+}
+ @keyframes shake{
+    10% {
+        transform: rotate(15deg)
+        
+    }
+     20%{
+        transform:rotate(-15deg)
+        
+    } 30%{
+        transform:rotate(15deg)
+        
+    } 40%{
+        transform:rotate(-15deg)
+        
+    }
+}
+footer p{ /* Changed from .text1 to footer p */
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+#arrow{ /* Changed from #arrows to #arrow */
+    width: 60px;
+    height: 60px;
+    /* margin: 0px 20px; Removed */
+    /* border: 1px solid red; Removed */
+    border-radius: 50%;
+    display: flex; /* Ensure it's a flex container */
+    justify-content:center;
+    align-items: center;
+     background-color: orange;
+    position: fixed; /* Make it float */
+    bottom: 20px; /* Position from bottom */
+    right: 20px; /* Position from right */
+}
+html{
+    scroll-behavior: smooth;
+}
